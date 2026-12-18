@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JoinCircle | Visual comparison</title>
+<style>
+body{margin:0;background:#f5f4fe;font:16px system-ui;color:#14182a}
+header{position:sticky;top:0;background:#151928;color:white;padding:16px;text-align:center}
+select,a{color:#5846d2;background:white;font:inherit;padding:6px;border-radius:6px;margin:4px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+figure{margin:0;text-align:center} figcaption{padding:10px;font-weight:bold}
+img{width:100%;max-width:var(--size);box-shadow:0 4px 16px #1112}
+</style>
+<header>JoinCircle · <select aria-label="Viewport">
+<option value="desktop">Desktop 1348</option><option value="tablet">Tablet 768</option><option value="mobile">Mobile 390</option></select>
+<a href="../dist/index.html">Open recreation</a></header>
+<main>
+<figure><figcaption>Original</figcaption><img alt="Original homepage"></figure>
+<figure><figcaption>Recreation</figcaption><img alt="Student homepage"></figure>
+</main>
+<script>
+const choice=document.querySelector('select');
+function compare(){
+  const size=choice.value;
+  document.body.style.setProperty('--size',({desktop:1348,tablet:768,mobile:390})[size]+'px');
+  document.images[0].src='original-'+size+'.png';
+  document.images[1].src='developed-'+size+'.png';
+}
+choice.onchange=compare;
+compare();
+</script></html>

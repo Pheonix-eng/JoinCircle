@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>JoinCircle | Student homepage recreation</title>
+  <link rel="icon" href="assets/brand.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/brand.png" alt="">Join<span>Circle</span></a>
+    <button id="toggle" aria-expanded="false" aria-controls="links" aria-label="Menu"><img src="assets/list.svg" alt=""></button>
+    <nav id="links" aria-label="Main">
+      <div class="pages">
+        <a href="https://www.joincircle.ca/events.php">Explore</a>
+        <a href="https://www.joincircle.ca/events.php?category=meetup">Meetup</a>
+        <a href="https://www.joincircle.ca/events.php?category=dating">Dating</a>
+        <a href="https://www.joincircle.ca/events.php?category=friends">Friends</a>
+        <a href="https://www.joincircle.ca/community-guidelines.php">Safety</a>
+        <a href="https://www.joincircle.ca/contact.php">Contact</a>
+      </div>
+      <div class="actions">
+        <a href="https://www.joincircle.ca/login.php">Log in</a>
+        <a class="btn" href="https://www.joincircle.ca/register.php">Join free</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="pill"><img src="assets/stars.svg" alt="">Real events. Real people. Better connections.</div>
+      <h1>Find your people.<br><span>Join the circle.</span></h1>
+      <p>Discover curated meetups, friendship events and hosted dating experiences. Reserve a spot, keep your ticket on your phone and show up knowing what to expect.</p>
+      <form role="search" action="https://www.joincircle.ca/events.php" method="get">
+        <label><img src="assets/search.svg" alt=""><input name="q" aria-label="Search events, interests or venues" placeholder="Search events, interests or venues"></label>
+        <select name="category" aria-label="Experience">
+          <option value="">All experiences</option>
+          <option value="meetup">Meetup</option>
+          <option value="dating">Dating</option>
+          <option value="friends">Friends</option>
+        </select>
+        <button class="btn">Explore events <img src="assets/arrow-right.svg" alt=""></button>
+      </form>
+      <div class="checks"><span>Secure member accounts</span><span>Digital tickets</span><span>Hosted check-in</span><span>All events 19+</span></div>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="stats">
+      <div><strong>0</strong>upcoming experiences</div>
+      <div><strong>300+</strong>community members</div>
+      <div><strong>108</strong>spots reserved</div>
+    </div>
+    <section>
+      <small>Choose your vibe</small>
+      <h2>Ways to connect</h2>
+      <p>Categories are managed by the JoinCircle organizer, so discovery can grow with the community.</p>
+      <div class="grid categories">
+        <a href="https://www.joincircle.ca/events.php?category=meetup">
+          <i><img src="assets/people.svg" alt=""></i><h3>Meetup</h3>
+          <p>Communities around interests, culture, hobbies and local experiences.</p>
+        </a>
+        <a href="https://www.joincircle.ca/events.php?category=dating">
+          <i><img src="assets/heart.svg" alt=""></i><h3>Dating</h3>
+          <p>Hosted dating experiences and social mixers.</p>
+        </a>
+        <a href="https://www.joincircle.ca/events.php?category=friends">
+          <i><img src="assets/person-hearts.svg" alt=""></i><h3>Friends</h3>
+          <p>Low-pressure activities designed for genuine friendships.</p>
+        </a>
+      </div>
+    </section>
+    <section>
+      <small>Coming up</small>
+      <div class="row"><h2>Plans worth showing up for</h2><a class="outline" href="https://www.joincircle.ca/events.php">View all events</a></div>
+      <div class="empty">
+        <img src="assets/calendar-plus.svg" alt="">
+        <h3>Your first events are coming soon</h3>
+        <p>Publish an event from the admin dashboard and it will appear here.</p>
+      </div>
+    </section>
+    <section class="steps">
+      <div><small>Simple by design</small><h2>From browsing to belonging.</h2>
+        <p>No complicated social network required. Find an experience, reserve your spot and meet people in person.</p>
+      </div>
+      <ol class="grid">
+        <li><h3>Discover</h3><p>Filter by Meetup, Dating or Friends and choose an event that fits.</p></li>
+        <li><h3>Reserve</h3><p>Choose a ticket, apply an offer and pay online or select cash when available.</p></li>
+        <li><h3>Show up</h3><p>Keep your QR ticket on your phone and check in with the event host.</p></li>
+      </ol>
+    </section>
+    <section>
+      <div class="panel safety">
+        <div><div class="pill"><img src="assets/shield-check.svg" alt="">Community-first</div>
+          <h2>A better event starts with clear expectations.</h2>
+          <p>JoinCircle is built around respectful behavior, consent, transparent event details and hosted check-in. All events are 19+, and guests should bring valid government-issued photo ID in case staff request age or identity verification.</p>
+        </div>
+        <a class="btn" href="https://www.joincircle.ca/community-guidelines.php">Read safety guidelines</a>
+      </div>
+    </section>
+    <section>
+      <div class="panel account">
+        <div><small>One account</small><h2>Tickets, offers and plans in one place.</h2>
+          <p>Members can manage upcoming tickets, payment status, discounts and check-in details from a clean personal dashboard.</p>
+        </div>
+        <a class="btn" href="https://www.joincircle.ca/register.php">Create free account</a>
+      </div>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="columns">
+      <div>
+        <a class="brand" href="#top"><img src="assets/brand.png" alt="">Join<span>Circle</span></a>
+        <p>Real-life connections, thoughtfully hosted. Discover meetups, make new friends and join respectful dating experiences around your city.</p>
+        <div class="pill"><img src="assets/geo-alt.svg" alt="">Built in British Columbia</div>
+      </div>
+      <div><h3>Explore</h3>
+        <a href="https://www.joincircle.ca/events.php">All events</a>
+        <a href="https://www.joincircle.ca/events.php?category=meetup">Meetup</a>
+        <a href="https://www.joincircle.ca/events.php?category=dating">Dating</a>
+        <a href="https://www.joincircle.ca/events.php?category=friends">Friends</a>
+      </div>
+      <div><h3>Members</h3>
+        <a href="https://www.joincircle.ca/dashboard.php">My tickets</a>
+        <a href="https://www.joincircle.ca/offers.php">Offers</a>
+        <a href="https://www.joincircle.ca/community-guidelines.php">Community safety</a>
+      </div>
+      <div><h3>JoinCircle</h3>
+        <a href="https://www.joincircle.ca/contact.php">Contact</a>
+        <a href="https://www.joincircle.ca/privacy.php">Privacy</a>
+        <a href="https://www.joincircle.ca/terms.php">Terms</a>
+        <p>All JoinCircle events are 19+. Valid government-issued photo ID may be requested at entry.</p>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 JoinCircle.ca · Student recreation by Levi</span><span>19+ events · Bring valid government-issued photo ID.</span></div>
+  </div>
+</footer>
+</body>
+</html>
